@@ -1,0 +1,350 @@
+{
+  "gemma2b_4": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": 12,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 8.35,
+      "tau": 0,
+      "gamma_max": 9.193793878555297
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": 6,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 12.450000000000001,
+      "tau": 0.3,
+      "gamma_max": 7.48498793363571
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": 9,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 10.55,
+      "tau": 0,
+      "gamma_max": 9.122198572158814
+    }
+  ],
+  "gemma2b_10": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": 12,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.0001,
+      "beta": 8.450000000000001,
+      "tau": 0,
+      "gamma_max": 10.407997131347656
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": 6,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.0001,
+      "beta": 17.85,
+      "tau": 0.3,
+      "gamma_max": 6.92695426940918
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": 9,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.0001,
+      "beta": 11.450000000000001,
+      "tau": 0,
+      "gamma_max": 10.740289688110352
+    }
+  ],
+  "gemma2b_10_shared200": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": 12,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 8.35,
+      "tau": 0,
+      "gamma_max": 9.193793878555297
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": 6,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 12.450000000000001,
+      "tau": 0.3,
+      "gamma_max": 7.48498793363571
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": 9,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 10.55,
+      "tau": 0,
+      "gamma_max": 9.122198572158814
+    }
+  ],
+  "gemma2b_it_4": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": null,
+      "raw_mid_probe": "zero",
+      "C": 0.001,
+      "beta": 8.950000000000001,
+      "tau": 0.3,
+      "gamma_max": 5.719886302947998
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": null,
+      "raw_mid_probe": "zero",
+      "C": 0.001,
+      "beta": 4.9,
+      "tau": 0.3,
+      "gamma_max": 4.745172500610352
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": null,
+      "raw_mid_probe": "zero",
+      "C": 0.001,
+      "beta": 8.950000000000001,
+      "tau": 0.3,
+      "gamma_max": 5.756791591644287
+    }
+  ],
+  "gemma2b_it_10": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": null,
+      "raw_mid_probe": "zero",
+      "C": 0.0001,
+      "beta": 4.3,
+      "tau": 0,
+      "gamma_max": 4.87443208694458
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": null,
+      "raw_mid_probe": "zero",
+      "C": 0.0001,
+      "beta": 2.5,
+      "tau": 0,
+      "gamma_max": 3.645932912826538
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": null,
+      "raw_mid_probe": "zero",
+      "C": 0.0001,
+      "beta": 10.8,
+      "tau": 0.3,
+      "gamma_max": 5.102479457855225
+    }
+  ],
+  "gemma2b_it_10_shared200": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": null,
+      "raw_mid_probe": "zero",
+      "C": 0.001,
+      "beta": 8.950000000000001,
+      "tau": 0.3,
+      "gamma_max": 5.719886302947998
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": null,
+      "raw_mid_probe": "zero",
+      "C": 0.001,
+      "beta": 4.9,
+      "tau": 0.3,
+      "gamma_max": 4.745172500610352
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": null,
+      "raw_mid_probe": "zero",
+      "C": 0.001,
+      "beta": 8.950000000000001,
+      "tau": 0.3,
+      "gamma_max": 5.756791591644287
+    }
+  ],
+  "llama31_8b_it_4": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": 13,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 3.5,
+      "tau": 0.3,
+      "gamma_max": 4.481258869171143
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": 9,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 1.4000000000000001,
+      "tau": 0,
+      "gamma_max": 4.024065971374512
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": 13,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 1.5,
+      "tau": 0,
+      "gamma_max": 6.916624546051025
+    }
+  ],
+  "llama31_8b_it_10": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": 13,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 2.9000000000000004,
+      "tau": 0,
+      "gamma_max": 5.9554572105407715
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": 9,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 2.6,
+      "tau": 0,
+      "gamma_max": 3.707615852355957
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": 13,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 4.0,
+      "tau": 0,
+      "gamma_max": 5.5447678565979
+    }
+  ],
+  "llama31_8b_it_10_shared200": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": 13,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 3.5,
+      "tau": 0.3,
+      "gamma_max": 4.481258869171143
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": 9,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 1.4000000000000001,
+      "tau": 0,
+      "gamma_max": 4.024065971374512
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": 13,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 1.5,
+      "tau": 0,
+      "gamma_max": 6.916624546051025
+    }
+  ],
+  "qwen25_7b_it_4": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": 15,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 1.25,
+      "tau": 0.5,
+      "gamma_max": 0.8376191854476929
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": 17,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 2.0500000000000003,
+      "tau": 0.5,
+      "gamma_max": 5.480042934417725
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": 8,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 1.05,
+      "tau": 0.5,
+      "gamma_max": 0.9479817748069763
+    }
+  ],
+  "qwen25_7b_it_10": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": 15,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 0.75,
+      "tau": 0.5,
+      "gamma_max": 0.8079200983047485
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": 17,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 6.1000000000000005,
+      "tau": 0.4,
+      "gamma_max": 7.605722904205322
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": 8,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 0.6000000000000001,
+      "tau": 0.3,
+      "gamma_max": 0.8729175925254822
+    }
+  ],
+  "qwen25_7b_it_10_shared200": [
+    {
+      "policy": 42,
+      "raw_mid_probe_layer": 15,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 1.25,
+      "tau": 0.5,
+      "gamma_max": 0.8376191854476929
+    },
+    {
+      "policy": 43,
+      "raw_mid_probe_layer": 17,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 2.0500000000000003,
+      "tau": 0.5,
+      "gamma_max": 5.480042934417725
+    },
+    {
+      "policy": 44,
+      "raw_mid_probe_layer": 8,
+      "raw_mid_probe": "frozen standardized linear",
+      "C": 0.001,
+      "beta": 1.05,
+      "tau": 0.5,
+      "gamma_max": 0.9479817748069763
+    }
+  ]
+}

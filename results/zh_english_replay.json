@@ -1,0 +1,86 @@
+{
+  "en_gemma2b_10.npz": {
+    "prompt_sha": "83f3b2df74c2f589ebb69fb729b8832def9c265d421e70a2c14680f660ad4be7",
+    "B1_reference_checked": false,
+    "gamma_TR_pct_W_C": [
+      100.0,
+      100.0
+    ],
+    "legacy_TR_pct_W_C": [
+      96.86666666666667,
+      96.46666666666667
+    ]
+  },
+  "en_gemma2b_it_4.npz": {
+    "prompt_sha": "409d8f7094b60fc85c2a7e8b1cebc90233b13365647b13ef26adfb93102feabe",
+    "B1_reference_checked": true,
+    "gamma_TR_pct_W_C": [
+      96.39999999999999,
+      78.8
+    ],
+    "legacy_TR_pct_W_C": [
+      0.0,
+      0.0
+    ]
+  },
+  "en_gemma2b_it_10.npz": {
+    "prompt_sha": "83f3b2df74c2f589ebb69fb729b8832def9c265d421e70a2c14680f660ad4be7",
+    "B1_reference_checked": true,
+    "gamma_TR_pct_W_C": [
+      100.0,
+      100.0
+    ],
+    "legacy_TR_pct_W_C": [
+      0.0,
+      0.0
+    ]
+  },
+  "en_llama31_8b_it_4.npz": {
+    "prompt_sha": "12a800591abb379a778104c54c6c72c0f08cecd2ace41934350edc99f627eff9",
+    "B1_reference_checked": true,
+    "gamma_TR_pct_W_C": [
+      98.4,
+      88.4
+    ],
+    "legacy_TR_pct_W_C": [
+      100.0,
+      100.0
+    ]
+  },
+  "en_llama31_8b_it_10.npz": {
+    "prompt_sha": "83f3b2df74c2f589ebb69fb729b8832def9c265d421e70a2c14680f660ad4be7",
+    "B1_reference_checked": true,
+    "gamma_TR_pct_W_C": [
+      100.0,
+      100.0
+    ],
+    "legacy_TR_pct_W_C": [
+      99.86666666666667,
+      99.46666666666667
+    ]
+  },
+  "en_qwen25_7b_it_4.npz": {
+    "prompt_sha": "8a4d6688c95d376194aec1fce753bbc2bfc79385b768485ebcc21b4c8cd7d1d6",
+    "B1_reference_checked": true,
+    "gamma_TR_pct_W_C": [
+      79.66666666666666,
+      26.6
+    ],
+    "legacy_TR_pct_W_C": [
+      100.0,
+      100.0
+    ]
+  },
+  "en_qwen25_7b_it_10.npz": {
+    "prompt_sha": "83f3b2df74c2f589ebb69fb729b8832def9c265d421e70a2c14680f660ad4be7",
+    "B1_reference_checked": true,
+    "gamma_TR_pct_W_C": [
+      82.53333333333333,
+      62.2
+    ],
+    "legacy_TR_pct_W_C": [
+      99.33333333333333,
+      99.06666666666666
+    ]
+  }
+}

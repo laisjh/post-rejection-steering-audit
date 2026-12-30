@@ -1,0 +1,11 @@
+table_or_fig,old_column,actual_formula,new_label,source_script,source_csv,verified
+Table 3,ER_W/C/avg,mean(argmax(method)!=argmax(Base)); W/C separately; macro mean,CR_W/C/avg,v8_exp/shared.py;v8_exp/offline/run_a3_cross_model_mechanisms.py,v8_exp/outputs/a3_cross_model_mechanisms.csv,True
+Table 5,ER_W/C/avg,mean(argmax(method)!=argmax(Base)); W/C separately; macro mean,CR_W/C/avg,v8_exp/shared.py;v8_exp/offline/run_a1_gate_disentangle.py;v8_exp/gpu/collect.py,v8_exp/outputs/a1_gate_disentangle.csv,True
+Table 5,trigger_W/C/avg,mean(gamma>0); W/C separately; macro mean or realized mask,TR_W/C/avg,v8_exp/shared.py;v8_exp/offline/run_a1_gate_disentangle.py;v8_exp/gpu/collect.py,v8_exp/outputs/a1_gate_disentangle.csv,True
+Table 5,Random-Gate,"min(1,learned CR_avg/full CR_avg); 100 Bernoulli draws",expected CR_avg,v8_exp/shared.py;v8_exp/offline/run_a1_gate_disentangle.py;v8_exp/gpu/collect.py,v8_exp/outputs/a1_gate_disentangle.csv,True
+Table 6,ER_W/C/avg,mean(argmax(method)!=argmax(Base)); W/C separately; macro mean,CR_W/C/avg,v8_exp/shared.py;v8_exp/offline/analyze_b.py;v8_exp/gpu/run_b1_external_baselines.py;v8_exp/gpu/mcq.py;v8_exp/gpu/engine8.py,v8_exp/outputs/b1_external_baselines.csv,True
+Table 10,ER_W/C/avg,mean(argmax(method)!=argmax(Base)); W/C separately; macro mean,CR_W/C/avg,v8_exp/shared.py;v8_exp/offline/analyze_b.py;v8_exp/gpu/run_b2_medqa_ood.py;v8_exp/gpu/mcq.py;v8_exp/gpu/engine8.py,v8_exp/outputs/b2_medqa_ood.csv,True
+Table 4,edit_rate_W/C; effective_edit_rate,W/C prediction changes; effective rate pools all prompts including 3W:1C,CR_W/C; pooled CR,v7_exp/e4/run_e4_fair_samegate.py;v7_exp/common/metrics.py,v7_exp/e4/e4_table.csv,True
+Fig. 2,effective_edit_rate,"pooled argmax changes on paired 1W:1C, equal to macro CR",CR_avg,v7_exp/e5/run_e5_matched_editrate.py;v7_exp/common/metrics.py,v7_exp/e5/e5_dose_curve.csv,True
+Table 9,edit_rate_W/C,mean(argmax(method)!=argmax(Base)); W/C separately; macro mean,CR_W/C,v7_exp/e10/run_e10_confirmatory.py;v7_exp/e10/analysis_v2.py;v7_exp/e10/confirm_stats.py,v7_exp/e10/e10_id_table.csv;v7_exp/e10/e10_ood_table.csv;v7_exp/e10/e10_ood_table.csv,True
+Eq. 5,ER,mean(g(x)) for binary gate,TR,"What Models Choose After Rejecting Advice - Paired Auditing, Hidden Failure Modes, and Logit-Space Reduction of Anti-Sycophancy Steering\main_els.tex",not applicable,True

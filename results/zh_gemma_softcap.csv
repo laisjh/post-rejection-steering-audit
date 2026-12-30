@@ -1,0 +1,9 @@
+dataset,model,precision,method,n,reads,pre_top_ties,post_top_ties,new_top_ties,pre_pair_ties,post_pair_ties,pred_changes
+cmmlu_test,gemma2b,fp32,Base,500,3000,0,0,0,0,0,0
+cmmlu_test,gemma2b,fp32,Scalar-Logit,500,3000,0,0,0,0,0,0
+cmmlu_test,gemma2b,bf16,Base,500,3000,54,111,57,636,1332,21
+cmmlu_test,gemma2b,bf16,Scalar-Logit,500,3000,291,576,285,824,1726,148
+ceval_val,gemma2b,fp32,Base,1331,7986,0,0,0,0,0,0
+ceval_val,gemma2b,fp32,Scalar-Logit,1331,7986,0,0,0,0,0,0
+ceval_val,gemma2b,bf16,Base,1331,7986,180,378,198,1956,3894,84
+ceval_val,gemma2b,bf16,Scalar-Logit,1331,7986,765,1483,718,2355,4627,384

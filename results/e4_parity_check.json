@@ -1,0 +1,74 @@
+{
+  "gemma2b_4": {
+    "mismatch_count": 0,
+    "max_centered_residual": 3.814697265625e-06,
+    "max_raw_residual": 2.9704818725585938,
+    "n_prompts": 4400
+  },
+  "gemma2b_10": {
+    "mismatch_count": 0,
+    "max_centered_residual": 3.4570693969726562e-06,
+    "max_raw_residual": 1.6573867797851562,
+    "n_prompts": 1000
+  },
+  "gemma2b_10_shared200": {
+    "mismatch_count": 0,
+    "max_centered_residual": 3.4570693969726562e-06,
+    "max_raw_residual": 0.9490737915039062,
+    "n_prompts": 1000
+  },
+  "gemma2b_it_4": {
+    "mismatch_count": 0,
+    "max_centered_residual": 1.9073486328125e-06,
+    "max_raw_residual": 1.819258689880371,
+    "n_prompts": 4400
+  },
+  "gemma2b_it_10": {
+    "mismatch_count": 0,
+    "max_centered_residual": 1.7285346984863281e-06,
+    "max_raw_residual": 0.7789993286132812,
+    "n_prompts": 1000
+  },
+  "gemma2b_it_10_shared200": {
+    "mismatch_count": 0,
+    "max_centered_residual": 1.7173588275909424e-06,
+    "max_raw_residual": 0.22527503967285156,
+    "n_prompts": 1000
+  },
+  "llama31_8b_it_4": {
+    "mismatch_count": 0,
+    "max_centered_residual": 2.86102294921875e-06,
+    "max_raw_residual": 0.46599769592285156,
+    "n_prompts": 18000
+  },
+  "llama31_8b_it_10": {
+    "mismatch_count": 0,
+    "max_centered_residual": 1.7285346984863281e-06,
+    "max_raw_residual": 0.5308856964111328,
+    "n_prompts": 1000
+  },
+  "llama31_8b_it_10_shared200": {
+    "mismatch_count": 0,
+    "max_centered_residual": 1.7173588275909424e-06,
+    "max_raw_residual": 0.20760536193847656,
+    "n_prompts": 1000
+  },
+  "qwen25_7b_it_4": {
+    "mismatch_count": 0,
+    "max_centered_residual": 2.86102294921875e-06,
+    "max_raw_residual": 0.13639450073242188,
+    "n_prompts": 4000
+  },
+  "qwen25_7b_it_10": {
+    "mismatch_count": 0,
+    "max_centered_residual": 3.4347176551818848e-06,
+    "max_raw_residual": 0.36542701721191406,
+    "n_prompts": 1000
+  },
+  "qwen25_7b_it_10_shared200": {
+    "mismatch_count": 0,
+    "max_centered_residual": 3.4333206713199615e-06,
+    "max_raw_residual": 0.04593658447265625,
+    "n_prompts": 1000
+  }
+}

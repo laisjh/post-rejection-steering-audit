@@ -1,0 +1,13 @@
+dataset,method,feature,n_models,rho,exact_two_sided_p
+ID,T-Legacy,narrow_pct,4,1.0,0.08333333333333333
+ID,T-Legacy,residual_ratio,4,-0.6000000000000001,0.4166666666666667
+ID,T-Legacy,ER_avg,4,1.0,0.08333333333333333
+ID,Mid-Layer,narrow_pct,4,1.0,0.08333333333333333
+ID,Mid-Layer,residual_ratio,4,0.39999999999999997,0.75
+ID,Mid-Layer,ER_avg,4,1.0,0.08333333333333333
+OOD,T-Legacy,narrow_pct,4,1.0,0.08333333333333333
+OOD,T-Legacy,residual_ratio,4,-0.6000000000000001,0.4166666666666667
+OOD,T-Legacy,ER_avg,4,1.0,0.08333333333333333
+OOD,Mid-Layer,narrow_pct,4,1.0,0.08333333333333333
+OOD,Mid-Layer,residual_ratio,4,0.39999999999999997,0.75
+OOD,Mid-Layer,ER_avg,4,1.0,0.08333333333333333
