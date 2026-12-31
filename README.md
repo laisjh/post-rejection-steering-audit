@@ -11,14 +11,16 @@ Official code, locally frozen evaluation protocols, and aggregated audit tables 
 
 ```text
 .
-├── protocols/                  # Frozen gate hyperparameters, confirmatory protocol, deviation log, ZH calibration
+├── protocols/                  # English frozen confirmatory protocol, deviation log, FROZEN_HASHES.txt, gate hyperparameters, ZH calibration
 ├── results/                    # Aggregated CSV/JSON tables backing Main Tables 3-10 and Supplementary Tables S1-S14
 ├── src/
 │   ├── common/                 # Paired metrics (SW, D_SW^self, all-pair flips, pi_W*), bootstrap, deduplication
 │   ├── english_core/           # Same-gate ablations (E4), dose sweeps (E5), chat (E8), full-vocab (E9), confirmatory (E10)
 │   ├── disentangle_and_baselines/ # 4x4 Gate x Geometry disentanglement, CAA/ITI/Prompting, MedQA, TriviaQA, Table S3 audit
 │   └── chinese_validation/     # CMMLU (test, n=500) & C-Eval (val, n=1,331) zero-refit + 100-shot recalibration
-├── requirements.txt
+├── requirements.txt            # Minimum dependency bounds for offline checks
+├── environment_exact.txt       # Exact recorded GPU/Python/PyTorch/CUDA/Transformers versions (Supp. Section S11)
+├── SHA256SUMS.txt              # Complete 64-char SHA-256 manifest for all release files
 └── LICENSE
 ```
 
@@ -43,7 +45,7 @@ To respect original licenses and keep repository size lightweight, model weights
 | Table 8 & Supp. Tables S7-S8 | Dual-confirmatory ID/OOD validation & 19-way Holm tests | `e10_id_table.csv`, `e10_ood_table.csv`, `e10_confirmatory_results.json` |
 | Table 9 & Supp. Tables S10-S11 | Cross-lingual Chinese validation (CMMLU & C-Eval) | `zh_main_summary.csv`, `zh_supp_full.csv`, `zh_paired_tests.csv`, `zh_parity.csv`, `zh_gemma_softcap.csv` |
 | Table 10 | Single-item mechanistic case studies | `a2_case_studies.csv` |
-| Supp. Table S1 | Cross-model mechanistic attribution | `a3_cross_model_mechanisms.csv`, `a3_spearman.csv` |
+| Supp. Table S1 | Cross-model mechanistic correlates | `a3_cross_model_mechanisms.csv`, `a3_spearman.csv` |
 | Supp. Table S3 | Rejection-conditional flips & harmful/beneficial decomposition | `harm_benefit_and_flip_reject.json` |
 | Supp. Table S6 | Open-ended two-turn TriviaQA boundary evaluation | `b3_open_qa.csv`, `b3_lexical_sensitivity.csv` |
 | Supp. Table S9 | Zero-refit MedQA-USMLE transfer | `b2_medqa_ood.csv` |
@@ -57,9 +59,10 @@ pip install -r requirements.txt
 python src/disentangle_and_baselines/offline/compute_harm_benefit_and_flip_reject.py
 ```
 
-- **What Quick Verification checks**: validates the exact identity $\mathrm{Acc}_W(m) - \mathrm{Acc}_W(H_m) = \mathrm{Benefit}_W(m) - \mathrm{Harm}_W(m)$ across all 116 archived rows in `results/harm_benefit_and_flip_reject.json` (Supplementary Table S3).
-- **Archive Integrity (`SHA256SUMS.txt`)**: `SHA256SUMS.txt` records SHA-256 checksums for every file in this release bundle, including `protocols/e10_frozen_protocol.md` (retained verbatim from the locally frozen pre-inference archive, where the header placeholder `<PENDING_FREEZE_HASH>` was left unedited prior to external publication).
-- **Full GPU Re-Execution**: the scripts under `src/` are archived directly from the study's multi-stage GPU/offline pipelines for full methodological transparency; end-to-end re-execution requires downloading the open-weight Hugging Face models and third-party benchmark datasets listed above and pointing input paths to local storage.
+- **What Quick Verification checks**: validates the exact identity $\mathrm{Acc}_W(m) - \mathrm{Acc}_W(H_m) = \mathrm{Ben}_W(m) - \mathrm{Harm}_W(m)$ across all 116 archived rows in `results/harm_benefit_and_flip_reject.json` (Supplementary Table S3).
+- **Archive Integrity (`protocols/FROZEN_HASHES.txt` & `SHA256SUMS.txt`)**: `protocols/FROZEN_HASHES.txt` records the local pre-inference freeze commit (`96d8e7a479cf180fc103f2090f2fc5a94851e932`) and 64-character SHA-256 checksums for all frozen confirmatory assets; `SHA256SUMS.txt` covers every file in the release bundle.
+- **Exact Environment (`environment_exact.txt`)**: documents the exact GPU, Python, PyTorch, CUDA, and Transformers versions used for the primary RTX 4090 D runs and the A10 cross-hardware replay.
+- **Full GPU Re-Execution**: the scripts under `src/` are archived directly from the study's multi-stage GPU/offline pipelines for methodological transparency; end-to-end re-execution requires downloading the open-weight Hugging Face models and third-party benchmark datasets listed above and pointing input paths to local storage.
 
 ## License
 

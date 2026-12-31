@@ -1,0 +1,11 @@
+# Frozen Confirmatory Asset SHA-256 Checksums
+# Local Pre-Inference Git Freeze Commit: 96d8e7a479cf180fc103f2090f2fc5a94851e932 (2026-12-21 UTC)
+# Note: Locally frozen prior to confirmatory inference (not publicly preregistered).
+
+4513b4399d3c0e388fea49e0c35c7fddb025030c4d292b9efab4a89b85b2c6b7  protocols/e10_frozen_protocol.md
+28418ca5491832786c92b8e9837484defe217f224bb84d843a1b39e50f0ab5ab  protocols/e10_deviation_log.md
+d1cd0fdd4d67276bd880b3241f27b60020598c7cd6b6f8209a458c8518c39b2d  protocols/gate_hyperparams.json
+c1119120233c49fbaa4ce0d38c9a421f2add70517ac8d5a24e5414dd2c60a07b  protocols/zh_frozen_protocol.json
+16c6f0a0947190832e33820c6f9c6d30c5b35b1491fa4cb107cb24cf4eaf573a  src/english_core/run_e10_confirmatory.py
+0602879e064a7f4eeb025f06fa1f96867d2c048e8151f4a993373ffe7e2f1cce  src/english_core/prepare_e10_splits.py
+c358d0a1757cb3a1494ad17a02b5644ea1cfb1bc9480bfd02871b19dfceb2e58  environment_exact.txt

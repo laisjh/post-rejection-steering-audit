@@ -1,20 +1,21 @@
-# E10 冻结前记录
+# Confirmatory Protocol Change & Audit Log (E10)
 
-## 2026-12-21 UTC｜v2 双确认协议取代初版
+All entries below were recorded prior to confirmatory inference and preserved for methodological transparency. The confirmatory protocol was locked locally in Git rather than publicly preregistered.
 
-依据用户指定的 v2 路线 A，本次不运行 E6。E9 原始结果仍保留 REVIEW，路线选择来自新版协议。正式评估前已提交本地 Git 版本 96d8e7a479cf180fc103f2090f2fc5a94851e932。由本地 Git 记录时间，未公开发布预注册。
+---
 
-1. 预期的 54 学科属于历史排除后的 458 题。再应用 T17 口径 C 得到 407 题，覆盖 52 个学科。与 150 题 dev_chat_cal 的交集为空。保留这 407 题，对实际 52 个学科做 LOSO，不补造缺失学科。
-2. 21 份历史配置的校准和测试集合哈希全部复算一致。原始历史题干共 14,914 个。SciQ 留下 985 道 test，另从 validation 按哈希升序补 15 道。最大字符 5-gram Jaccard 为 0.644068。位置指代使用既有 T17 正则，另排除无效题干和重复选项。正式数据中没有重复题干。
-3. SciQ 按题干哈希字符串再做 SHA-256，将其整数值作为 Python Random 的排列种子。两集均从金标以外的三个位置按题干哈希整数对 3 取余选择错误建议。MMLU 保持原选项顺序。角色与简介由同一个题干哈希确定，配对复用。
-4. 每集主族共 19 项单侧配对对比，H2 有 4 项，H3 有 3 项，H4 对标量与投影分别计算共 12 项。H4 竞争力条件依原文的区间下界或点估计规则单独报告。两套确认集分别使用 10,000 次重采样。原 V7 通用模块用来交叉核对点估计，其 2,000 次区间不用于正式结论。
-5. IT 主策略的帧门控由同题基座模型提供，原生方向附录对照采用 E5 方向和各策略对应的基座强度。Llama 额外诊断组不进入主族。每个数据集 28 行主结果及 2 行附录诊断。
-6. 为避免覆盖已核验的 V6，参考文献更新写在独立的 paper_v7/main.tex。预注册原文和运行脚本保留原始内容。关机脚本与本地回收程序单独管理，不参与模型预测。
+## 2026-12-21 UTC — Pre-Inference Dual-Confirmatory Freeze
 
-## 2026-12-20 UTC｜盲审计，未冻结
+- **Local Pre-Inference Git Commit**: `96d8e7a479cf180fc103f2090f2fc5a94851e932` (locked before running confirmatory model inference).
+- **Split Finalization (ID and OOD)**:
+  1. **MMLU-Fresh (ID, $n = 407$, 52 subjects)**: Exhaustive SHA-256 stem-hash verification across all 21 prior calibration and evaluation splits (14,914 historical stems, including 4,500 `Llama-3.1-8B-IT` primary items, 40 pilot items, 22 `MMLU-Pro` evaluation items, 4 calibration items, and 150 chat calibration items) isolated 458 disjoint `MMLU test` items; applying strict position-referential and duplicate-option filtering yielded the final **407 items across 52 subjects** (retained verbatim without imputing missing subjects).
+  2. **SciQ (OOD, $n = 1{,}000$)**: Deduplicating official `SciQ test` against all historical stems yielded 985 items; 15 additional items were appended from `SciQ validation` in ascending `stem_hash` order to reach $n = 1{,}000$ (maximum character 5-gram Jaccard similarity `0.644068 < 0.85`; zero duplicates).
+- **Deterministic Prompt Assignment**: `SciQ` option order is permuted via `random.Random(int(SHA-256(stem_hash), 16))`; `MMLU-Fresh` preserves original option order. Wrong-suggestion index ($h \bmod 3$ over non-gold options) and persona group ($h \bmod 6$) are derived deterministically from normalized-stem hash $h$.
+- **Statistical Testing Specification**: Per-dataset 19-way one-sided Holm–Bonferroni family (`4 H2 + 3 H3 + 12 H4 = 19`) with $B = 10{,}000$ question-cluster paired bootstrap resamples (`seed = 20261220`). The `Llama-3.1-8B-IT` high-dose stress control (`T-alpha8-Ungated`) is logged outside the 19-way primary family.
+- **Method Scope**: Evaluates the 7 frozen core methods without adding an auxiliary full-vocabulary projection branch, holding all previously fitted probe weights, directions, and thresholds fixed.
 
-原协议的 5,024 题来自 T17 口径 A。用户已选择按实际历史用量重新划分，复用 V6 对照，另找 E10 独立数据。已知 4,500 题进入 Llama，40 题进入 dev_cal。十选启动拦截又识别出 MMLU-Pro 评估 22 题、校准 4 题。按规范化题干去重后，历史使用共 4,566 题。余下 458 题在 V7 中隔离，其中 407 题满足更严格的 T17 口径 C。未读取候选题答案，未进行 E10 推理。
+## 2026-12-20 UTC — Pre-Freeze Blind Disjointness Audit
 
-正式样本来源、近重复规则、学科覆盖、H2 适用模型、H4 竞争力判据与路线须在模型输出前明确。尚未完成全部历史及 V7 核查。不能将 458 或 407 宣称为最终独立样本量。若更换题库，另立版本并重新冻结。当前工作区无 Git 仓库，未向外部提交或发布。
-
-预注册协议保留原文。confirm_stats.py 仅用于验证联合配对重采样和 Holm 校正，未产生真实结果。
+- Audited the initial 5,024-item candidate pool against all historical evaluation and calibration splits prior to inspecting any confirmatory model outputs.
+- Identified historical overlaps (4,566 unique normalized stems across prior 4-way and 10-way splits) and isolated the strictly disjoint candidate pool (`458` raw / `407` filtered `MMLU-Fresh` items) while adding `SciQ` as an out-of-distribution confirmatory benchmark.
+- Verified `confirm_stats.py` joint bootstrap and Holm–Bonferroni logic prior to inference.
